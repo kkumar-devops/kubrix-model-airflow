@@ -1,0 +1,8 @@
+site_name: "model-airflow"
+site_description: "Documentation for model-airflow"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
