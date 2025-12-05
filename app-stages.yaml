@@ -1,4 +1,4 @@
-teamName: kubrix
+teamName: admins
 appName: model-airflow
 repoUrl: https://github.com/kkumar-devops/kubrix-model-airflow
 createAppNamespace: true
